@@ -1,6 +1,16 @@
 
 ## 1.1.0
 
+- Limit context menu height and make scrollable
+
+- Downgrade Nevada to fix subgraphs separating too much regression
+
+- Fix layout errors in relationship detail view
+
+- Bypass restore popup if old scene was empty
+
+- Fix broken relationship list item and handle long types
+
 - Add WebGL compatibility mode setting
 
 - Perspective aware Search Component
@@ -17,7 +27,19 @@
 
 - Avoid uniform value suggestions to improve search suggestion performance
 
+- disable web-browser autocomplete on search bar
+
+- animate search suggestion list
+
+- Cancel previous suggestion queries as searchbar input updates
+
+- improve icon picker search
+
 - Generate cypher correctly for temporal and spatial types
+
+- browser support notification for unsupported browsers on login
+
+- add the animated bloom loading icon
 
 - Run search on picking a suggestion, autocomplete with tab
 
@@ -37,7 +59,11 @@
 
 - Fix dense node expansion and present appropriate message
 
+- add Firefox and Edge to the list of supported browsers
+
 - Provide user friendly message for unique constraint violation on duplicate node
+
+- fix property editing with Microsoft Edge
 
 
 ## 1.0.3
