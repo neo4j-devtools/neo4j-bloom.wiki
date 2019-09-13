@@ -1,4 +1,49 @@
 
+## 1.1.2
+
+- Topic/fix no fetch props large dataset
+
+
+## 1.1.2
+
+- Fix not show hidden rels on expand and detailed view of node
+
+- Fix slow query limit load, improve fetch results code, fix missing nodes if override limit
+
+- Check Bloom version matches server plugin version
+
+- Add metadata to all queries
+
+- Topic/launch external url properties
+
+- Topic/fix no fetch props large dataset
+
+
+## 1.1.1
+
+- Fix relationship table styling in node inspector for Edge
+
+- Fix for search phrase parameter suggestions not showing right away
+
+- Fixes a memory leak caused by node animations
+
+- Enable copying text from node/relationship details and other views
+
+- Perspectives: Relationship tab usability improvements
+
+- Auto-grow search input, Increase search suggestions coherence and navigation
+
+- Track only visible graph changes for undo/redo and limit history to 10
+
+- User session management
+
+- Ensure uniqueness of nodes until limit reached (chunk approach for fetching results)
+
+- Fix crash on hover over 'Create relationship' if none exists
+
+- Change resultset limit from the settings
+
+
 ## 1.1.0
 
 - Limit context menu height and make scrollable
