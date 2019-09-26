@@ -1,5 +1,5 @@
 
-## 1.1.2
+## 1.1.3
 
 - Topic/fix no fetch props large dataset
 
@@ -15,8 +15,6 @@
 - Add metadata to all queries
 
 - Topic/launch external url properties
-
-- Topic/fix no fetch props large dataset
 
 
 ## 1.1.1
