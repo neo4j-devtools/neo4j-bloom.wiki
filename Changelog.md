@@ -1,3 +1,7 @@
+## 1.1.4
+
+- Make Bloom run if listRoles is not avaliable
+
 
 ## 1.1.3
 
