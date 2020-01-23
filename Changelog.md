@@ -1,6 +1,23 @@
-## 1.1.4
+
+## 1.2.0
+
+- Topic/instant show of search phrase suggestions
+
+- Don't persist activated nodes
+
+- Show message when auth is disabled
 
 - Make Bloom run if listRoles is not avaliable
+
+- Advanced selective expansion - Expand by Type/Category
+
+- Search parameter data types
+
+- Fix performance on autogenerate perspective when many categories
+
+- improve ui performance
+
+- Extend style rule conditions for labels
 
 
 ## 1.1.3
