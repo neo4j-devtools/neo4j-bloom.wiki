@@ -1,4 +1,19 @@
 
+## 1.3.0
+
+- Topic/fix search phrases limit
+
+- update nevada version
+
+- Removing admin mode
+
+- Add backtips on remove property
+
+- ensure perspective editing is not possible when plugin is installed and user has no write permissions
+
+- Bump Nevada - Pick up Ms Edge icon fix
+
+
 ## 1.2.0
 
 - Topic/instant show of search phrase suggestions
