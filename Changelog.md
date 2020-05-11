@@ -1,4 +1,19 @@
 
+## 1.3.1
+
+- Generate zip file on csv export
+
+- show loading spinner while generating perspective
+
+- filter database list to remove duplicates with server clusters
+
+- Map all Neo4j kernel types
+
+- Send integer search phrase parameter as Neo4j bigint type
+
+- Fix crash - escape regexp characters in legend filter text
+
+
 ## 1.3.0
 
 - Topic/fix search phrases limit
