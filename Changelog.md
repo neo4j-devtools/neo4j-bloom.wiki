@@ -1,4 +1,31 @@
 
+## 1.3.2
+
+- Fix crash - escape regexp characters in legend filter text
+
+- Fix comments at search queries
+
+- Set timer in chunk approach, clean code
+
+- Topic/license expired modal fix
+
+- Fixing expand sub menu sometimes not showing up
+
+- Timeout on transactions / fix catch error on transactions
+
+- Set user agent in driver to indicate app name (neo4j-bloom) + version
+
+- Adding backticks for roles and users
+
+- Change count nodes on legend per category
+
+- Remove category index, add incremental category id
+
+- Added an experimental feature for exporting all perspectives at once
+
+- Show spinner in relationship types tab if relationship type counts is not loaded
+
+
 ## 1.3.1
 
 - Generate zip file on csv export
@@ -10,8 +37,6 @@
 - Map all Neo4j kernel types
 
 - Send integer search phrase parameter as Neo4j bigint type
-
-- Fix crash - escape regexp characters in legend filter text
 
 
 ## 1.3.0
