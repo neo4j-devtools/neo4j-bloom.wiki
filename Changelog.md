@@ -1,4 +1,37 @@
 
+## 1.4.0
+
+- Do not use search timeout for 3.4 servers
+
+- Display rest of first suggestion
+
+- Make visualisation update when editing a relationship property
+
+- Handle when license expiry is exactly 7 days away
+
+- Show metadata on empty input, rest of locked evaluations suggestions
+
+- Fix create role in 3.5
+
+- Performance fix when having many (50-100+) categories
+
+- clear search state properly when database changes
+
+- fix incorrect escaping of '&' '<' and '>' introduced in dompurify v2
+
+- use  square-root-based scale for node sizing
+
+- add logging of Bloom plugin auth errors to console output
+
+- Scroll suggestions by holding down/up keys
+
+- Fix bug where Bloom would not always return all search results when searching for a graph pattern
+
+- Optimise generated Cypher for searching by removing unnecessary filtering
+
+- Don't sort search suggestions by length
+
+
 ## 1.3.2
 
 - Fix crash - escape regexp characters in legend filter text
