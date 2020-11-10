@@ -1,4 +1,27 @@
 
+## 1.4.1
+
+- Improve performance on large datasets with many categories
+
+- Improve locking suggestions
+
+- Fix for DeepLink search
+
+- Made node positions reset when switching back to force-directed layout
+
+- always show the clear search icon when text exists
+
+- Run hierarchical layout in a Web Worker - don't block UI while layout is computing
+
+- Search box grows & shrinks repeatedly when entering a long pattern
+
+- Highlight search phrase values
+
+- Fix bug - DeepLink Search does not show value suggestions
+
+- Fix Styling issue in Perspective Title
+
+
 ## 1.4.0
 
 - Do not use search timeout for 3.4 servers
