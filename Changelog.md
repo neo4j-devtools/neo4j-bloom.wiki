@@ -1,4 +1,39 @@
 
+## 1.5.0
+
+- Topic/remove duplicate node shortcut
+
+- Stop suggestions when in search phrase mode
+
+- Remove chunk approach from search phrases
+
+- Feature: auto min/max point for rule based styling
+
+- Bugfix: equal minPoint, maxPoint and value in sizeRule lets node disappear
+
+- Fix bug where not all property keys were suggested when building a graph pattern for a specific property key
+
+- Fix error when searching using search phrase and the phrase contains parenthesis
+
+- Remove array type from style rules
+
+- Bugfix: Hierarchical button active color
+
+- Reset applyColor/Size on change property
+
+- Add minimap
+
+- Bugfix: Perspective and Legend, handle very long category or rel names
+
+- Escape special characters in cypher queries
+
+- Fix limit message for update queries
+
+- Filter RelationshipTypes in Graph Pattern and Path expansion Search
+
+- Prevent incorrect perspective changes that happend while perspective dashboard was open
+
+
 ## 1.4.1
 
 - Improve performance on large datasets with many categories
@@ -15,11 +50,15 @@
 
 - Search box grows & shrinks repeatedly when entering a long pattern
 
+- Handle procedure access control in Neo4j 4.2
+
 - Highlight search phrase values
 
 - Fix bug - DeepLink Search does not show value suggestions
 
 - Fix Styling issue in Perspective Title
+
+- Fix console warning when opening the property dropdown
 
 
 ## 1.4.0
