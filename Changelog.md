@@ -1,4 +1,35 @@
 
+## 1.5.1
+
+- Optimisation - fixed double fetching of suggestions when deleting a locked evaluation
+
+- Topic/add auto select setting
+
+- Pack subgraphs in a grid instead of on a line in hierarchical layout
+
+- Perspective panel polish
+
+- apply query limit to node expansions
+
+- Sidebar tooltips
+
+- Feature: Canny.io integration
+
+- https://github.com/neo4j/neo4j-javascript-driver/wiki/4.2-changelog
+
+- Deep link enhancements
+
+- New selection styling, bent relationships in hierarchical layout
+
+- Bugfix: Context menu, refresh data
+
+- Refactor context menu
+
+- Fix - Search phrase are slow to be suggested
+
+- Fix DeepLink duplicate search when re-logging
+
+
 ## 1.5.0
 
 - Topic/remove duplicate node shortcut
