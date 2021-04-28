@@ -1,4 +1,40 @@
 
+## 1.6.0
+
+- New branding for desktop icon
+
+
+## 1.6.0
+
+- Handle deep link in Desktop when Bloom is open
+
+- Added "between" style rule
+
+- do not disable presentation mode toggle when scene is empty
+
+- Logout time configuration
+
+- Reduce suggestion value queries to one a single query for performance
+
+- Reduce empty suggestion queries with locked suggestion evaluation
+
+- Fix - Page unresponsive when selecting all relationship types in Perspective Drawer
+
+- Switched to reactive drivers
+
+- Added filtering feature
+
+- Properly support virtual nodes and relationships
+
+- Suggestion - Add query plan result Cache
+
+- Don't reset search component when changing style rules
+
+- Rebranding
+
+- New branding for desktop icon
+
+
 ## 1.5.1
 
 - Optimisation - fixed double fetching of suggestions when deleting a locked evaluation
