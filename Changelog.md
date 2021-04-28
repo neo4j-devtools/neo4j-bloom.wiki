@@ -1,5 +1,5 @@
 
-## 1.6.0
+## 1.6.1
 
 - New branding for desktop icon
 
@@ -31,8 +31,6 @@
 - Don't reset search component when changing style rules
 
 - Rebranding
-
-- New branding for desktop icon
 
 
 ## 1.5.1
