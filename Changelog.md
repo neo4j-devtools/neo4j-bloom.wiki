@@ -1,4 +1,33 @@
 
+## 1.7.0
+
+- Fix: Allow selection with enter for filtering dropdowns
+
+- 4.3 - Enable Database Home
+
+- 4.3 Compatibility - Roles and new privileges
+
+- 4.3 lookup indexes have not the properties column
+
+- Fix timeout issue on sandbox/aura
+
+- Topic: Search phrase drawer improvements
+
+- update nevada to latest version
+
+- Fix: Expand leads to unconnected nodes
+
+- User is not allowed to share perspective to PUBLIC role
+
+- Add clear scene shortcut
+
+- ensure commented cypher is not included when checking for limit or write statements
+
+- Auto generate perspective final PR
+
+- Add update property action on refresh
+
+
 ## 1.6.1
 
 - New branding for desktop icon
@@ -31,6 +60,8 @@
 - Don't reset search component when changing style rules
 
 - Rebranding
+
+- Remove check of 10000K rows
 
 
 ## 1.5.1
