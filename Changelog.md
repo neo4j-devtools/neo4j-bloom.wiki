@@ -1,4 +1,19 @@
 
+## 1.8.0
+
+- Fix error when adding an empty label to a node
+
+- upgrade driver to 4.3.1
+
+- SSO support, OIDC/OAuth
+
+- Topic Multi User Concurrent Editing
+
+- Add date/time support
+
+- Add save screenshot button
+
+
 ## 1.7.0
 
 - Fix: Allow selection with enter for filtering dropdowns
@@ -26,6 +41,12 @@
 - Auto generate perspective final PR
 
 - Add update property action on refresh
+
+- Made minimap transition slide + opacity and not scale
+
+- Fix: Deep link parameters on Desktop
+
+- Fix: remove comma in CardList
 
 
 ## 1.6.1
