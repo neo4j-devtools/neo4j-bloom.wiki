@@ -1,4 +1,33 @@
 
+## 1.9.0
+
+- Disable random sampling for quick scan perspectives
+
+- ensure tab pane in legend is scrollable
+
+- Make SSO work when Bloom is hosted from a path and not the root of the web server
+
+- Tooltip on hovering over node/rel
+
+- Reset scene if logging in with a different user than when scene was saved
+
+- Reveal relationships among selected nodes
+
+- Icon color fix
+
+- Usability improvements to card list
+
+- Add a couple of customer specific hosts to the Aura allowlist to make it possible to connect to an Aura database from those hosts
+
+- New UI in settings for changing product analytics consent settings
+
+- Multi editing - Fix conflict resolution order
+
+- Topic: Tracking for screenshot export functionality
+
+- Fix: Wrong displayed username in settings panel
+
+
 ## 1.8.0
 
 - Fix error when adding an empty label to a node
@@ -9,9 +38,15 @@
 
 - Topic Multi User Concurrent Editing
 
+- Do not show empty scene if nodes exists
+
 - Add date/time support
 
 - Add save screenshot button
+
+- Fix DateTime filtering
+
+- Fix: Duplicate nodes with temporal and spatial property types
 
 
 ## 1.7.0
