@@ -1,4 +1,29 @@
 
+## 2.0.0
+
+- Change fonts to Nunito Sans
+
+- Topic: SSO refresh-token functionality and DiscoveryAPI
+
+- Fix: Search deeplink with empty database led to exception
+
+- Use Segment.io for tracking
+
+- Feature/hiding credentials
+
+- Fix: Transaction error handling - allow retries
+
+- Saving and Sharing Scenes
+
+- Add experimental feature to explicitly set a search phrase as read or write transaction
+
+- Fix: Text capitalization
+
+- Node editing enhancements - delete, better handling of constraints, add new properties
+
+- Histogram
+
+
 ## 1.9.0
 
 - Disable random sampling for quick scan perspectives
