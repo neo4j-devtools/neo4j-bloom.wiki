@@ -1,4 +1,43 @@
 
+## 2.1.0
+
+- Fix: Disable certain actions in scene viewing mode
+
+- Fix missing restore dialog for desktop dbms switch
+
+- Fix bug where captions of nodes didn't always update in the visualisation
+
+- Fix: Logout time OFF crashes Bloom
+
+- New logging system
+
+- Fulltext search performance improvements when there are no fulltext indexes
+
+- Cast parameter values to the right data types
+
+- Set histogram bin count to be larger or equal to unique values
+
+- Fix search phrase in deep link is not working with Scenes
+
+- ensure encryption settings are valid for neo js driver
+
+- Remove search messages when we change perspective
+
+- Fixed some cases where the style editor popup was cut off
+
+- Add toggle button to enable/disable Cytoscape layout
+
+- Improve color picker performance
+
+- Increase Information Density
+
+- Better handling of WebGL errors
+
+- Improved date/time support (editing, histograms, full range of values supported by Neo4j supported)
+
+- Show a error message if label is already in a category
+
+
 ## 2.0.0
 
 - Change fonts to Nunito Sans
@@ -22,6 +61,15 @@
 - Node editing enhancements - delete, better handling of constraints, add new properties
 
 - Histogram
+
+
+## 1.9.1
+
+- Topic: SSO refresh-token functionality and DiscoveryAPI
+
+- Fix: Search deeplink with empty database led to exception
+
+- Fix: Transaction error handling - allow retries
 
 
 ## 1.9.0
@@ -51,6 +99,20 @@
 - Topic: Tracking for screenshot export functionality
 
 - Fix: Wrong displayed username in settings panel
+
+
+## 1.8.2
+
+- Make SSO work when Bloom is hosted from a path and not the root of the web server
+
+- Add a couple of customer specific hosts to the Aura allowlist to make it possible to connect to an Aura database from those hosts
+
+
+## 1.8.1
+
+- Disable random sampling for quick scan perspectives
+
+- ensure tab pane in legend is scrollable
 
 
 ## 1.8.0
@@ -107,6 +169,11 @@
 - Fix: Deep link parameters on Desktop
 
 - Fix: remove comma in CardList
+
+
+## 1.6.2
+
+- Fix timeout issue on sandbox/aura
 
 
 ## 1.6.1
@@ -271,6 +338,19 @@
 - Don't sort search suggestions by length
 
 
+## 1.3.3
+
+- Do not use search timeout for 3.4 servers
+
+- Make visualisation update when editing a relationship property
+
+- Handle when license expiry is exactly 7 days away
+
+- Fix create role in 3.5
+
+- Performance fix when having many (50-100+) categories
+
+
 ## 1.3.2
 
 - Fix crash - escape regexp characters in legend filter text
@@ -347,9 +427,16 @@
 - Extend style rule conditions for labels
 
 
+## 1.1.4
+
+- Make Bloom run if listRoles is not avaliable
+
+
 ## 1.1.3
 
 - Topic/fix no fetch props large dataset
+
+- Don't persist activated nodes
 
 
 ## 1.1.2
@@ -426,6 +513,8 @@
 
 - improve icon picker search
 
+- improve icon picker search
+
 - Generate cypher correctly for temporal and spatial types
 
 - browser support notification for unsupported browsers on login
@@ -455,6 +544,39 @@
 - Provide user friendly message for unique constraint violation on duplicate node
 
 - fix property editing with Microsoft Edge
+
+
+## 1.0.6
+
+- Perspective aware Search Component
+
+- Bump Nevada - pick up zoom towards mouse and faster select changes
+
+- Handle duplicate properties for a category and removal of a label
+
+- Perspective relationship management
+
+- Hide uncategorised data and enable hiding categories
+
+- Add UI for hiding labels in the perspective
+
+- Avoid uniform value suggestions to improve search suggestion performance
+
+
+## 1.0.5
+
+- Fix broken relationship list item and handle long types
+
+- Limit context menu height and make scrollable
+
+- Add WebGL compatibility mode setting
+
+
+## 1.0.4
+
+- Fix layout errors in relationship detail view
+
+- Bypass restore popup if old scene was empty
 
 
 ## 1.0.3
