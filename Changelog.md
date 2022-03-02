@@ -1,4 +1,15 @@
 
+## 2.1.1
+
+- Fix bug where size of nodes were inverted when applying style rule for node size
+
+- Fix styling of error messages in the search phrase editor
+
+- Fix timezone translation when original time and translated time is not in the same day
+
+- Make sure Bloom shows an error message for all WebGL problems and make error message more user friendly
+
+
 ## 2.1.0
 
 - Fix: Disable certain actions in scene viewing mode
