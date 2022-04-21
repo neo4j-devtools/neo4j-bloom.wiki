@@ -1,4 +1,35 @@
 
+## 2.2.0
+
+- Fix bug where size of nodes were inverted when applying style rule for node size
+
+- Fix styling of error messages in the search phrase editor
+
+- Make sure Bloom shows an error message for all WebGL problems and make error message more user friendly
+
+- Fix timezone translation when original time and translated time is not in the same day
+
+- Improve filtering of suggestions that don't return results
+
+- New feature: Scene Actions
+
+- Fix duplicate a node with style crashes
+
+- Fix share scene for reader with access to perspective and scene nodes.
+
+- Display search phrase on top of search
+
+- Captions re-design and improvements
+
+- fix crash when creating search phrase
+
+- Recognize Urls in arrays with more than one element
+
+- Apply default rel styling to scene migration
+
+- Fix tooltip value type in histograms
+
+
 ## 2.1.1
 
 - Fix bug where size of nodes were inverted when applying style rule for node size
