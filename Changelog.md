@@ -1,4 +1,11 @@
 
+## 2.2.1
+
+- Fix bug where search phrase list was not scrollable
+
+- Fix a bug where caption styling for relationships were not loaded when restoring scene
+
+
 ## 2.2.0
 
 - Fix bug where size of nodes were inverted when applying style rule for node size
