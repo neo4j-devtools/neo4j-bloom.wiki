@@ -1,4 +1,19 @@
 
+## 2.3.0
+
+- Fix bug where search phrase list was not scrollable
+
+- Fix a bug where caption styling for relationships were not loaded when restoring scene
+
+- Close secondary drawer on perspective select
+
+- Add GDS panel for running an visualising graph algorithms in Bloom
+
+- Making Bloom compatible with Neo4j 5.0
+
+- Fix an issue where the visualisation got stuck in the low detail mode (without captions etc) even when the graph was zoomed in
+
+
 ## 2.2.1
 
 - Fix bug where search phrase list was not scrollable
