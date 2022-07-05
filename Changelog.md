@@ -1,4 +1,13 @@
 
+## 2.3.1
+
+- Fixed a bug where the orientation setting in the GDS panel had no effect
+
+- Fix display of large integers as node caption
+
+- Adding Metadata to all queries and remove support for db without transactional config
+
+
 ## 2.3.0
 
 - Fix bug where search phrase list was not scrollable
