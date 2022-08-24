@@ -1,4 +1,33 @@
 
+## 2.4.0
+
+- Fixed a bug where the orientation setting in the GDS panel had no effect
+
+- Fix display of large integers as node caption
+
+- Adding Metadata to all queries and remove support for db without transactional config
+
+- NX - Inspector and cardlist
+
+- Feature showcase search phrase
+
+- Fix/share scene admin
+
+- Auto-sync feature for perspectives
+
+- Feature/layout settings
+
+- reset style rules when config changes, / 2 for betweeeness
+
+- Topic/modal dialog nx update
+
+- Feature legend panel
+
+- Nx cardlist
+
+- Prevent delete property after cancel on node editing mode
+
+
 ## 2.3.1
 
 - Fixed a bug where the orientation setting in the GDS panel had no effect
