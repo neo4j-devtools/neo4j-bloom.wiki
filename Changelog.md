@@ -1,4 +1,9 @@
 
+## 2.4.1
+
+- Add 5.0 support
+
+
 ## 2.4.0
 
 - Fixed a bug where the orientation setting in the GDS panel had no effect
