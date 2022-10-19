@@ -1,4 +1,35 @@
 
+## 2.5.0
+
+- Fix overlap of labels in inspector
+
+- Add 5.0 support
+
+- Feature/select related and singles
+
+- Add new login modal
+
+- Pebble/db info perspective gallery
+
+- Feature Reorder Scene Actions
+
+- Feature/search scenes and perspectives
+
+- Fix double clicking to open nodes in neighbours tab in inspector
+
+- Never open perspective drawer on new DB connections
+
+- Stay on edit mode if error on create node
+
+- Fix loading node with start, end, and type properties
+
+- Don't require the Bloom plugin when connecting to Aura databases
+
+- Fix bug where Bloom would incorrectly show "User needs show index and constraint permissions" popup in some cases
+
+- Fix bug where opening the inspector for virtual relationships would cause an exception
+
+
 ## 2.4.1
 
 - Add 5.0 support
@@ -31,6 +62,8 @@
 - Nx cardlist
 
 - Prevent delete property after cancel on node editing mode
+
+- Fix overlap of labels in inspector
 
 
 ## 2.3.1
