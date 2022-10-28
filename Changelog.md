@@ -1,4 +1,11 @@
 
+## 2.5.1
+
+- Fix SSO login when connectURL parameter is specified
+
+- Fix Browser refresh forces user logout in Win
+
+
 ## 2.5.0
 
 - Fix overlap of labels in inspector
