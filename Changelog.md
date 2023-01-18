@@ -1,4 +1,11 @@
 
+## 2.6.1
+
+- Fixed a bug where users without write permission were not able to create perspectives in Bloom basic access
+
+- Apply scene action when we click an unselected node
+
+
 ## 2.6.0
 
 - Fix SSO login when connectURL parameter is specified
