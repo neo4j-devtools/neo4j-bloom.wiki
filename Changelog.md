@@ -1,4 +1,45 @@
 
+## 2.7.0
+
+- Fixed a bug where there was an extra scrollbar in the expand context menu
+
+- fix scenes panel overflow in firefox
+
+- Fixed a bug where users without write permission were not able to create perspectives in Bloom basic access
+
+- Apply scene action when we click an unselected node
+
+- Fix bug where pill had the wrong color in filter panel
+
+- Slicer perf improvements
+
+- Fix gds score not appearing in tooltip
+
+- Bugfix: fix white screen on scene deletion
+
+- Fixed a bug where saved cypher query was empty until a user clicks on textarea
+
+- Slicer - Show all common properties
+
+- Move Slicer out from experimental features
+
+- Fixed a bug so that Bloom can run GDS algorithms against a read replica in a Cluster
+
+- Fix issue where Bloom was making write transactions against the system DB
+
+- Coordinate layout
+
+- Feature share Scene via link
+
+- Experimental feature: new search component
+
+- Slicer - fix tooltip for duration properties
+
+- Fixed a bug where the search bar could suggest a node multiple times if it belonged to a category with multiple labels
+
+- Fixed a bug where opening Neighbors and Relationship tabs in node inspector might cause crash in Workspace
+
+
 ## 2.6.1
 
 - Fixed a bug where users without write permission were not able to create perspectives in Bloom basic access
@@ -51,6 +92,8 @@
 - Slicer
 
 - Fixed a bug where revealing nodes from the inspector neighbours tab was not working
+
+- Contextmenu missing scroll bar issue fixes
 
 
 ## 2.5.1
