@@ -1,4 +1,9 @@
 
+## 2.7.1
+
+- Fix perspective issues when duplicating an existing DB from a dump file
+
+
 ## 2.7.0
 
 - Fixed a bug where there was an extra scrollbar in the expand context menu
