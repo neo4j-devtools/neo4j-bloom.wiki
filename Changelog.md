@@ -1,4 +1,41 @@
 
+## 2.8.0
+
+- Fixed a bug where the search bar could suggest a node multiple times if it belonged to a category with multiple labels
+
+- Fixed a bug where opening Neighbors and Relationship tabs in node inspector might cause crash in Workspace
+
+- Fix perspective issues when duplicating an existing DB from a dump file
+
+- Fix for cardpane expansion issue
+
+- Fix favicon
+
+- Fix node constraint violation error is not showing the modal.
+
+- Fix an issue where Bloom stopped working if there is a composite DB
+
+- Enable user to use search phrase without parameter in Experimental Search component,
+
+- Allow SHOW ME A GRAPH to return nodes without relationship
+
+- Fix coordinate property name infer
+
+- Add Faceted results for Full-text Search in Experimental Search component.
+
+- More detail descriptions are shown user has forgotten adding bloom.* in dbms.security.procedures.unrestricted.
+
+- New Cypher Editor
+
+- Save pan coordinates in the Scene
+
+- Change error message for unauthorized users
+
+- Fix refreshData is not working
+
+- Added advanced node and relationship captions: more configurability, styling and placement options
+
+
 ## 2.7.1
 
 - Fix perspective issues when duplicating an existing DB from a dump file
