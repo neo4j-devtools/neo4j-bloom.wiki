@@ -1,4 +1,36 @@
 
+## 2.10.0
+
+- RBAC fixes: User without write permission should not be able to hide rel types or change text size in shared scenes.
+
+- Handle constraints when creating relationship.
+
+- Fix/copy link is not working in firefox and edge
+
+- Add tooltip to all floating icon buttons.
+
+- Fixed styling of export CSV modal when content is too large to fit.
+
+- fix icon size in database selector
+
+- Added search pattern support to experimental search component
+
+- Feature/search limit async iterators solution
+
+- Fix adding new property does not update perspective
+
+- fix misc style issues
+
+- Fix relationship pill text color in Slicer and color in Inspector
+
+
+## 2.9.0
+
+- Fixed style popup positioning in the Legend sidebar
+
+- RBAC fixes: User without write permission should not be able to hide rel types or change text size in shared scenes.
+
+
 ## 2.8.0
 
 - Fixed a bug where the search bar could suggest a node multiple times if it belonged to a category with multiple labels
