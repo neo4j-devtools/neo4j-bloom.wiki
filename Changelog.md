@@ -1,4 +1,11 @@
 
+## 2.10.1
+
+- Migrate to Needle 2.0
+
+- NDL styling fix
+
+
 ## 2.10.0
 
 - RBAC fixes: User without write permission should not be able to hide rel types or change text size in shared scenes.
