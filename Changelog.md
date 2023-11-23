@@ -1,4 +1,13 @@
 
+## 2.11.0
+
+- Fix styling, colors and remove icons
+
+- New search performance improvements
+
+- set search 2.0 as the default search
+
+
 ## 2.10.1
 
 - Migrate to Needle 2.0
